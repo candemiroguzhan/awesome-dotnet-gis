@@ -1,0 +1,88 @@
+name: Add a resource
+description: Suggest a .NET GIS resource for the list.
+title: "Add resource: "
+labels:
+  - resource
+  - triage
+body:
+  - type: input
+    id: project-name
+    attributes:
+      label: Project name
+      description: Official name of the project, package, standard, SDK, or documentation.
+      placeholder: NetTopologySuite
+    validations:
+      required: true
+  - type: input
+    id: project-url
+    attributes:
+      label: Project URL
+      description: Official repository, documentation, NuGet page, or product page.
+      placeholder: https://github.com/NetTopologySuite/NetTopologySuite
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: README category where the resource belongs.
+      placeholder: Core Geometry and Spatial Types
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Concise factual description.
+      placeholder: .NET geometry and topology library implementing OGC Simple Features concepts.
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: SPDX identifier, commercial status, or documentation/spec marker.
+      placeholder: BSD-3-Clause
+    validations:
+      required: true
+  - type: dropdown
+    id: maintenance-status
+    attributes:
+      label: Maintenance status
+      options:
+        - Active
+        - Archived
+        - Legacy
+        - Unmaintained
+        - Unknown
+    validations:
+      required: true
+  - type: dropdown
+    id: commercial-open-source
+    attributes:
+      label: Commercial or open-source
+      options:
+        - Open-source
+        - Commercial
+        - Standard or documentation
+        - Mixed or unclear
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason for inclusion
+      description: Explain why this resource is useful for .NET GIS developers.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Verification
+      options:
+        - label: I confirmed that the link works.
+          required: true
+        - label: I checked that the resource is not already listed.
+          required: true
+        - label: I used a concise factual description.
+          required: true

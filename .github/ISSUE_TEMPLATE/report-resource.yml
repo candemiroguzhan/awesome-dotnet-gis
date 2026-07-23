@@ -1,0 +1,48 @@
+name: Report a resource problem
+description: Report a broken, outdated, duplicate, or inaccurate resource.
+title: "Report resource: "
+labels:
+  - maintenance
+  - triage
+body:
+  - type: input
+    id: resource
+    attributes:
+      label: Resource
+      description: Name or URL of the resource.
+      placeholder: https://github.com/example/project
+    validations:
+      required: true
+  - type: dropdown
+    id: problem-type
+    attributes:
+      label: Problem type
+      options:
+        - Broken link
+        - Archived project
+        - Incorrect description
+        - License change
+        - Duplicate resource
+        - No longer relevant
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Describe the issue and include replacement links when available.
+    validations:
+      required: true
+  - type: input
+    id: suggested-fix
+    attributes:
+      label: Suggested fix
+      description: Optional replacement text, URL, or category.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked the current README entry before opening this report.
+          required: true

@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vs/
+.vscode/
+*.slnx
+
+# Build and package output
+bin/
+obj/
+artifacts/
+TestResults/
+
+# Logs
+*.log
+
+# Node tooling used by optional local link checks
+node_modules/
+package-lock.json
